@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="JDB.MadLid.UI/JDB.MadLid.UI.vcxproj" Id="4c36a3eb-e3da-4ba7-87fe-8b23b51e17c9" />
+</Solution>
